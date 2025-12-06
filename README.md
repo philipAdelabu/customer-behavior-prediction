@@ -41,4 +41,4 @@ While the virtual environment is still active and open through the conda command
 
 The link below shows a video of how the python program codes works.
 
-(video explaining the code)[]
+[video explaining the code](https://youtu.be/vlmWV8KJM50)

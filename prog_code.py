@@ -1,7 +1,5 @@
 #!/usr/bin/env python
 # coding: utf-8
-
-
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.impute import SimpleImputer
@@ -88,7 +86,7 @@ print(dframe.info())
 msgInfo("Raw dataset Describ() method.")
 print(dframe.describe())
 
-msgDesc("looking at the missing data out of 5000 samples.all the data that were assign NaN are missing data.")
+msgDesc("looking at the missing data out of 2000 samples.all the data that were assign NaN are missing data.")
 print(dframe.isnull().sum())
 
 
@@ -187,7 +185,10 @@ print("Building the model with some basic and default parameters values")
 rfc_m = RandomForestClassifier(verbose=0, random_state=0)
 
 rfc_m.fit(x_train, y_train)
+
+
 print("model score: %.3f" % rfc_m.score(x_test, y_test))
+
 y_pred = rfc_m.predict(x_test)
 
 print("RandomForestClassifier Accuracy: %.7f" % accuracy_score(y_test, y_pred))
